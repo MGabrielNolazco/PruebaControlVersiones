@@ -1,5 +1,5 @@
 git add nota.txt
 git commit -m "Cambio en experimento conflictivo"
-cambio sugerido por mi
+cambio sugerido por el becario
 GabrielMN
 Versión experimental
